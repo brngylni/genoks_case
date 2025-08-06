@@ -1,0 +1,33 @@
+# Docker Compose override for development
+# This file is automatically loaded by docker-compose
+
+services:
+  web:
+    volumes:
+      - .:/app
+    environment:
+      - DJANGO_ENV=development
+      - DEBUG=True
+    ports:
+      - "8000:8000"  # Direct access for development
+
+  celery_worker:
+    volumes:
+      - .:/app
+    environment:
+      - DJANGO_ENV=development
+      - DEBUG=True
+    command: celery -A tenant_project worker --loglevel=debug --concurrency=2
+
+  celery_beat:
+    volumes:
+      - .:/app
+    environment:
+      - DJANGO_ENV=development
+      - DEBUG=True
+
+  flower:
+    volumes:
+      - .:/app
+    environment:
+      - DJANGO_ENV=development

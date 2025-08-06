@@ -1,0 +1,49 @@
+# Core Django
+Django==4.2.7
+djangorestframework==3.14.0
+
+# Multi-tenancy
+django-tenants==3.5.0
+
+# Database
+psycopg2-binary==2.9.9
+
+# Redis & Caching
+redis==5.0.1
+django-redis==5.4.0
+hiredis==2.2.3
+
+# Background Tasks
+celery==5.3.4
+django-celery-beat==2.5.0
+django-celery-results==2.5.1
+
+# Authentication & Security
+djangorestframework-simplejwt==5.3.0
+django-oauth-toolkit==1.7.1
+cryptography==41.0.7
+
+# API Documentation
+drf-spectacular==0.27.0
+drf-spectacular[sidecar]==0.27.0
+
+# Filtering & Search
+django-filter==23.5
+djangorestframework-filters==1.0.0.dev2
+
+# Monitoring & Logging
+django-health-check==3.17.0
+django-extensions==3.2.3
+sentry-sdk[django]==1.38.0
+
+# Utilities
+python-dotenv==1.0.0
+django-cors-headers==4.3.1
+pillow==10.1.0
+requests==2.31.0
+psutil==5.9.6
+
+# Development & Testing
+django-debug-toolbar==4.2.0
+factory-boy==3.3.0
+faker==20.1.0
